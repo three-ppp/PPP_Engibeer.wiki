@@ -8,5 +8,7 @@
 * 大きすぎる単位のIssueや、変更した方が良さげなIssueがあった場合は、Slack上で相談が必要かもしれません。
 
 ## Figmaからの画像など切り出し
+Figma ワイヤーフレーム
+https://www.figma.com/file/SM5vxSjDcNI6V6HOtHLaB4/Trivia?node-id=0%3A1
 * Figmaにログインすると画像がダウンロードできるみたいです。
 * 同様にサイズなどはオブジェクトをクリックするなどすれば、Figma上に記載されているようですのでご参考ください。
