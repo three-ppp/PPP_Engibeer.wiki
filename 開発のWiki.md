@@ -1,6 +1,13 @@
 いい方法を思いついた方は、Slack上でみなさんにご相談いただき、Wikiにアップしましょう！
 
 ## Issue作成
+参考：
+＜しまぶーさんの要件＞
+https://qinsalon.slack.com/archives/C02GG1XRC67/p1634280640294600
+
+＜Figmaワイヤーフレーム＞
+https://www.figma.com/file/SM5vxSjDcNI6V6HOtHLaB4/Trivia?node-id=0%3A1
+
 * とにかくザクザク切る(ただしバックエンドと絡む部分もあるため、フロントのみの作成なのか、バックエンドなのか明記)
 * コメント欄にどこの画面についてのIssueか記載すると良さそうです(例:desktop-15など)
 * コンポーネントごとのIssueを作成することが望ましい
